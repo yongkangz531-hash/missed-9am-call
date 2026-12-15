@@ -3,11 +3,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Bureaucracy as the culprit: the alarm did not fail, it filed paperwork,
-// and the snooze button approved it — the excuse is absurd but the chain
-// of blame is weirdly complete, which is what makes it land in one line.
+// Bureaucracy as the culprit, with the chain of blame completed: the
+// alarm files, the snooze button approves the paperwork, and neither
+// tells the one person affected. That third beat turns a cute premise
+// into a closed loop — everyone in the system did their job except
+// informing me — which is what makes the excuse feel weirdly airtight.
 const entry: string =
-  "Sorry — my 9 AM alarm filed for emotional support, and my snooze button approved it without telling me.";
+  "Sorry — my 9 AM alarm filed for emotional support, my snooze button approved the paperwork, and neither told me.";
 
 // Gate: entry.txt must be 1-120 characters, one unpadded line.
 if (entry.length < 1 || entry.length > 120) {
